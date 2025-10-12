@@ -1,0 +1,30 @@
+body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    font-weight: normal;
+    background-image: url('https://cataas.com/cat');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header {
+    font-weight: 900;
+}
+
+h2 {
+    text-align: right;
+}
+
+h3 {
+    border: 1rem solid blue;
+}
+
+ul {
+    list-style-type: square;
+}
+
+footer {
+    background-color: whitesmoke;
+    padding: 0.3rem;
+}
+

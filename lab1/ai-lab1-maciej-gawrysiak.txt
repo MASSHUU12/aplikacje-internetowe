@@ -1,0 +1,2 @@
+Semantyczny HTML to HTMl, w którym tagi wykorzystywane są zgodnie z ich znaczeniem, np. tag p używany jest jako paragraf, czy h<n> jako nagłówek.
+Sugeruje się wykorzystywanie go w między innymi celach SEO oraz dostępności dla osób z niepełnosprawnościami np. czytników stron.

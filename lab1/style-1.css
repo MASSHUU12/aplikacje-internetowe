@@ -1,0 +1,24 @@
+body {
+    font-family: Superclarendon, 'Bookman Old Style', 'URW Bookman', 'URW Bookman L', 'Georgia Pro', Georgia, serif;
+    font-weight: normal;
+    background-image: url('https://cataas.com/cat');
+}
+
+header {
+    text-align: center;
+    color: gray;
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    text-decoration: underline;
+    border: dashed red;
+}
+
+ul {
+    text-transform: uppercase;
+}
+
