@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 2 - Lista Zadań</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Lista Zadań</h1>
+
+      <input
+        type="search"
+        id="search"
+        name="search"
+        placeholder="Szukaj zadań (min. 2 znaki)..."
+        autocomplete="off"
+      />
+
+      <div class="todo-tasks" id="todo-tasks"></div>
+
+      <form id="form">
+        <input
+          type="text"
+          id="task"
+          name="task"
+          placeholder="Nowe zadanie (3-255 znaków)..."
+          minlength="3"
+          maxlength="255"
+          required
+        />
+        <input type="datetime-local" id="date" name="date" />
+        <button type="submit" name="submit">Dodaj zadanie</button>
+      </form>
+
+      <div id="error-message" class="error-message"></div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
