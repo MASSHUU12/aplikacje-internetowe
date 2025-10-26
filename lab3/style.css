@@ -1,0 +1,110 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#controls {
+  padding: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+#main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+#map {
+  height: 50svh;
+  width: 50svw;
+  border: 1px solid #ccc;
+  position: relative;
+  box-sizing: border-box;
+}
+
+#puzzle-container {
+  display: none; 
+  box-sizing: border-box;
+  background: transparent;
+  touch-action: none;
+  user-select: none;
+  padding: 8px;
+}
+
+#puzzle-container h2,
+#puzzle-container h3 {
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+#puzzle-board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 1px;
+  border: 2px solid #333;
+  background-color: #ccc;
+  box-sizing: border-box;
+  width: 100%;
+  height: 360px; /* fixed height so board looks consistent in the column */
+  max-width: 100%;
+  align-items: stretch;
+  justify-items: stretch;
+}
+
+.drop-zone {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  border: 1px solid #aaa;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
+}
+
+#tile-stable {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px dashed #999;
+  min-height: 120px;
+  box-sizing: border-box;
+  background: rgba(255,255,255,0.95);
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.puzzle-piece {
+  width: 80px;
+  height: 80px;
+  background-size: cover;
+  background-position: center;
+  cursor: grab;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  touch-action: none;
+  user-select: none;
+}
+
+.puzzle-piece:active {
+  cursor: grabbing;
+}
+
+.piece-in-board {
+  cursor: default;
+  pointer-events: none;
+}
